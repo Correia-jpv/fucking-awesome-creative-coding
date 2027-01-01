@@ -374,6 +374,7 @@ _Please read the [contribution guidelines](contributing.md) before contributing.
 - [Bubble Breakdown](https://mrl.cs.nyu.edu/~perlin/bubble_breakdown/) - Shader breakdown by Perlin.
 - [Let's Make A Ray Marcher](https://www.shadertoy.com/view/MdBfRK) - Interactive Shader-Toy on writing a ray marcher.
 - [Raymarching](https://www.shadertoy.com/view/4dSfRc) - Interactive Shader-Toy raymarching tutorial.
+- [BotsTest AI Lab](https://ai.botstest.com/) - Interactive browser 3D physics and robotics simulator powered by Three.js WebGL, MuJoCo 4.2.0 WASM, and Rapier3D WASM (74 official robots, 35 scenes).
 
 ### Quick References • Cheat Sheets
 
